@@ -3,7 +3,7 @@ on:
   push:
 jobs:
   greeting:
-    runs-on: ubunt-latest
+    runs-on: ubuntu-latest
     steps:
       - name: "print in the console"
         run: echo "hello world"
