@@ -1,0 +1,9 @@
+name: "sample work flow"
+on:
+  push:
+jobs:
+  greeting:
+    runs-on: ubunt-latest
+    steps:
+      - name: "print in the console"
+        run: echo "hello world"
