@@ -1,0 +1,24 @@
+name: NodejsEKSPipeline
+on: 
+    push:
+    workflow_dispatch:
+     inputs:
+      projectName:
+        description: "project name to be deployed"
+        required: true
+        type: string
+      componentName:
+        description: "component name to be deployed"
+        required: true
+        type: string
+        
+
+jobs:
+  nodejs-eks-pipeline:
+    runs-on: ubuntu-latest
+    steps:
+      - name: checkout the code 
+        uses: actions/checkout@v3
+      
+      - name: print the files
+        run: ls -ltra
