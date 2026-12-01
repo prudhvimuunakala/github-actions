@@ -21,3 +21,13 @@ jobs:
         run: |
           echo "image-name: ${{ steps.step2.outputs.image }}"
           echo "version: ${{ steps.step2.outputs.version }}"
+
+      - name: access env variables
+        run: |
+          echo "course=DevOps" >> $GITHUB_ENV
+          echo "trainer=prudhvi" >> $GITHUB_ENV
+
+      - name: print env variables
+        run: |
+          echo "course=${course}"
+          echo "trainer=${trainer}"
