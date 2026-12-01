@@ -14,9 +14,9 @@ jobs:
         id: step2
         run: |
           echo "version=1.0.0" >> $GITHUB_OUTPUT"
-          echo "image-name=nginx" >> $GITHUB_OUTPUT"
+          echo "image=nginx" >> $GITHUB_OUTPUT"
 
       - name: third step
         run: |
-          echo "image-name: {{ steps.step2.outputs.image-name }}"
+          echo "image: {{ steps.step2.outputs.image }}"
           echo "version: {{ steps.step2.outputs.version }}"
