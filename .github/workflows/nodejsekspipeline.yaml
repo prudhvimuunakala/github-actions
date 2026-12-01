@@ -15,9 +15,14 @@ on:
 jobs:
   nodejs-eks-pipeline:
     runs-on: ubuntu-latest
+    
     steps:
       - name: checkout the code
         uses: actions/checkout@v7
 
-      - name: print the files
-        run: ls -ltra
+      - name: Read package.json version
+        id: package-version
+        run: echo "app_version=$(jq -r .version package.json)" >> "$GITHUB_ENV"
+
+      - name: Print version
+        run: echo "The version is ${{ env.app_version }}"
