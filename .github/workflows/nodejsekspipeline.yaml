@@ -15,7 +15,7 @@ on:
 jobs:
   nodejs-eks-pipeline:
     runs-on: ubuntu-latest
-    
+
     steps:
       - name: checkout the code
         uses: actions/checkout@v7
@@ -26,3 +26,6 @@ jobs:
 
       - name: Print version
         run: echo "The version is ${{ env.app_version }}"
+
+      - name: install dependencies
+        run: npm install
