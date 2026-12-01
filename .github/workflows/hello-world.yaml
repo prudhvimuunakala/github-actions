@@ -1,9 +1,9 @@
-name: "sample work flow"
-on:
-  push:
+name: Hello World
+on: [push]
+
 jobs:
-  greeting:
+  clone:
     runs-on: ubuntu-latest
     steps:
-      - name: "print in the console"
-        run: echo "hello world"
+      - name: hello world
+        run: echo "Hello World"
