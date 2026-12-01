@@ -10,13 +10,14 @@ jobs:
           echo "user name is ${{ secrets.DB_USER }}"
           echo "password is ${{ secrets.DB_PASSWORD }}"
           echo "database URL is ${{ vars.DB_URL }}"
+
       - name: seccond step
         id: step2
         run: |
-          echo "version=1.0.0" >> $GITHUB_OUTPUT"
-          echo "image=nginx" >> $GITHUB_OUTPUT"
+          echo "version=1.0.0" >> $GITHUB_OUTPUT
+          echo "image=nginx" >> $GITHUB_OUTPUT
 
       - name: third step
         run: |
-          echo "image: {{ steps.step2.outputs.image }}"
-          echo "version: {{ steps.step2.outputs.version }}"
+          echo "image-name: ${{ steps.step2.outputs.image }}"
+          echo "version: ${{ steps.step2.outputs.version }}"
