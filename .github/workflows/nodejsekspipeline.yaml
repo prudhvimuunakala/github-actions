@@ -1,7 +1,7 @@
 name: NodejsEKSPipeline
 on:
   push:
-  workflow_dispatch:
+  workflow_call:
     inputs:
       projectName:
         description: "project name to be deployed"
