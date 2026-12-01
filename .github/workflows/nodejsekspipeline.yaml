@@ -11,10 +11,6 @@ on:
         description: "component name to be deployed"
         required: true
         type: string
-      environment:
-        description: "environment name to be deployed"
-        required: true
-        type: string
 
 jobs:
   nodejs-eks-pipeline:
